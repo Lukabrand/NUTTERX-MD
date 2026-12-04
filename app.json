@@ -48,16 +48,6 @@
       "value": ".",
       "required": false
     },
-    "ANTILINK": {
-      "description": "Enable or disable AntiLink: true or false.",
-      "value": "true",
-      "required": false
-    },
-    "ANTIMENTION": {
-      "description": "Enable or disable AntiMention, which deletes group status mentions: true or false.",
-      "value": "true",
-      "required": false
-    },
     "ANTIDELETE": {
       "description": "Enable or disable AntiDelete: true or false.",
       "value": "true",
@@ -70,7 +60,7 @@
     },
     "ANTINUDES": {
       "description": "Enable or disable AntiNudes: true or false.",
-      "value": "true",
+      "value": "false",
       "required": false
     },
     "AUTOVIEWSTATUS": {
@@ -85,12 +75,12 @@
     },
     "AUTOLIKESTATUSEMOJIS": {
       "description": "Emojis used to like statuses, separated by commas (e.g. ❤️,🔥,😂). One is picked at random per status.",
-      "value": "❤️,🔥,😂,👍,😍",
+      "value": "❤️,💚,💜,💙",
       "required": false
     },
     "ANTICALL": {
       "description": "Enable or disable automatic rejection of incoming WhatsApp calls.",
-      "value": "true",
+      "value": "false",
       "required": false
     },
     "AUTOREAD": {
